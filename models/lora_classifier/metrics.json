@@ -1,0 +1,30 @@
+{
+  "best_epoch": 4,
+  "train_samples": 960,
+  "val_samples": 240,
+  "val_accuracy": 1.0,
+  "val_macro_f1": 1.0,
+  "confusion_matrix": [
+    [
+      80,
+      0,
+      0
+    ],
+    [
+      0,
+      80,
+      0
+    ],
+    [
+      0,
+      0,
+      80
+    ]
+  ],
+  "labels": [
+    "invoices",
+    "orders",
+    "contracts"
+  ],
+  "val_loss": 0.1712
+}

@@ -1,0 +1,29 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Heavy model caches & training archives
+hf_cache/
+*.zip
+
+# Personal test PDFs, routed files & runtime logs (privacy protection)
+local_storage/
+audit_log.csv
+*.pdf
+
+# Generated dataset (reproducible via build_dataset.py)
+data/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
